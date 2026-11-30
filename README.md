@@ -102,9 +102,9 @@ Encounter Builder does not use the network, has no accounts, collects nothing an
 
 ## Install
 
-From Obsidian: Settings → Community plugins → Browse → search "Encounter Builder".
+From Obsidian: open Settings → Community plugins. A new vault starts in Restricted mode, with no Browse button: press **Exit Restricted mode** (not **Turn on and reload**, which turns Restricted mode back on). Then press **Browse**, search "Encounter Builder", press **Install**, then **Enable**.
 
-By hand: copy `main.js`, `manifest.json` and `styles.css` from the latest release into `<your vault>/.obsidian/plugins/encounter-builder/`, then enable it under Community plugins.
+By hand: download `main.js`, `manifest.json` and `styles.css` from [the latest release](https://github.com/WickedCreativeSystems/encounter-builder/releases/latest) into `<your vault>/.obsidian/plugins/encounter-builder/`. Make the `plugins` and `encounter-builder` folders if they aren't there. `.obsidian` is a hidden folder, so turn on hidden files in your file manager to see it. Then open Settings → Community plugins, press **Exit Restricted mode** if it shows, press the reload button (the circular-arrow icon) next to Installed plugins, and switch Encounter Builder on.
 
 ## Also from this maker
 
@@ -116,6 +116,8 @@ By hand: copy `main.js`, `manifest.json` and `styles.css` from the latest releas
 
 ## Source
 
+https://github.com/walkertbrown/encounter-builder
+
 ## On your players' phones
 
 [DM Screen](https://github.com/walkertbrown/dm-screen), from the same maker, shows the fight on your players' phones once you start it: the turn order, hit points and conditions, with a battle map beside it. They open a link or a QR code in any phone browser, with nothing to install. DM Screen is paid ($12 once, on itch.io) with a free one-hour trial. Encounter Builder stays free.
@@ -123,8 +125,6 @@ By hand: copy `main.js`, `manifest.json` and `styles.css` from the latest releas
 ## Playing alone
 
 [Solo Oracle](https://github.com/walkertbrown/solo-oracle), from the same maker, is for games with no GM: ask it yes or no, frame scenes, keep threads and people, and roll on your own tables, with every answer written into the note. It's free.
-
-https://github.com/walkertbrown/encounter-builder
 
 ## Build
 
