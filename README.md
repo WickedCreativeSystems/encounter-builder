@@ -141,3 +141,5 @@ This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1
 ## All four paid tools for $20
 
 [The Tabletop Toolkit](https://bulkhead.bananafest-destiny.com/go/bundle/encounter-builder) on itch has DM Screen, Mapsmith Pro, Solo Oracle Pro and Bulkhead (a starship deck-plan maker). Bought one by one they cost $36. Together they are $20 until 1 January.
+
+The plugin's settings tab shows the same link, as one fixed line at the bottom. It is part of the plugin, loads nothing from the internet, and only opens the page if you click it (the click goes through our site, which counts it).
