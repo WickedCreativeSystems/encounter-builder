@@ -137,3 +137,7 @@ npm run build
 MIT licensed. 5E compatible.
 
 This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+## All four paid tools for $20
+
+[The Tabletop Toolkit](https://bulkhead.bananafest-destiny.com/go/bundle/encounter-builder) on itch has DM Screen, Mapsmith Pro, Solo Oracle Pro and Bulkhead (a starship deck-plan maker). Bought one by one they cost $36. Together they are $20 until 1 January.
